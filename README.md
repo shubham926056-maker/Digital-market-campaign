@@ -24,3 +24,9 @@ All performance figures are hypothetical sample data for demonstration, not actu
 ## Open the dashboard
 
 Open [`dashboard.html`](./dashboard.html) to view the interactive SONIQ brand and digital marketing campaign dashboard. It includes brand overview, campaign KPIs, platform performance, budget allocation, a platform filter, print option and CSV export. All figures are hypothetical academic sample data.
+
+## Dashboard Preview
+
+![SONIQ campaign dashboard preview](dashboard-preview.svg)
+
+Open the interactive dashboard: [index.html](index.html). All campaign figures are illustrative for this academic project.
