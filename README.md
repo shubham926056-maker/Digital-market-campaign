@@ -20,3 +20,7 @@ A PGDM academic project proposing a 30-day digital launch campaign for **SONIQ A
 
 ## Academic data disclaimer
 All performance figures are hypothetical sample data for demonstration, not actual ad results. No live advertisements have been launched and no advertising accounts are connected.
+
+## Open the dashboard
+
+Open [`dashboard.html`](./dashboard.html) to view the interactive SONIQ brand and digital marketing campaign dashboard. It includes brand overview, campaign KPIs, platform performance, budget allocation, a platform filter, print option and CSV export. All figures are hypothetical academic sample data.
